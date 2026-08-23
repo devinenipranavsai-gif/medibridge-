@@ -1,0 +1,6 @@
+{
+  "name": "MediBridge AI",
+  "description": "Unified healthcare coordination platform connecting patients, doctors, hospitals, labs, pharmacies, therapists, and emergency services with AI triage and full API engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
